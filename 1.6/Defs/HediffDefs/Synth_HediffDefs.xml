@@ -103,6 +103,10 @@
         <maxSeverity>1</maxSeverity>
         <stages>
             <li>
+                <label>revealed</label>
+            </li>
+            <li>
+                <minSeverity>1</minSeverity>
                 <becomeVisible>false</becomeVisible>
             </li>
         </stages>

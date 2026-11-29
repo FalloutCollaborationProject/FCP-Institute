@@ -8,7 +8,7 @@
     <ThingDef ParentName="FCP_Apparel_Makeable_Base">
         <defName>FCP_Apparel_Synth_Uniform</defName>
         <label>synth uniform</label>
-        <description>A plain grey-white bodysuit with padded bands at the chest and waist, issued to every Gen 2 synth that leaves the assembly line.</description>
+        <description>A plain gray-white bodysuit with padded bands at the chest and waist, issued to every Gen 2 synth that leaves the assembly line.</description>
         <thingCategories Inherit="False">
             <li>FCP_Institute_Apparel</li>
         </thingCategories>

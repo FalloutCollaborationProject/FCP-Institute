@@ -70,7 +70,7 @@
     <ThingDef ParentName="FCP_Institute_Apparel_Base">
         <defName>FCP_Apparel_Institute_Jumpsuit</defName>
         <label>Institute jumpsuit</label>
-        <description>A one-piece work suit issued to technicians and support staff, white across the shoulders and grey below, trimmed in orange around the collar. Pockets are placed for tools, not comfort.</description>
+        <description>A one-piece work suit issued to technicians and support staff, white across the shoulders and gray below, trimmed in orange around the collar. Pockets are placed for tools, not comfort.</description>
         <graphicData>
             <texPath>Things/Apparel/Institute_Apparel/Institute_Jumpsuit/FCP_Institute_Jumpsuit</texPath>
         </graphicData>

@@ -83,8 +83,8 @@
 
     <GeneDef ParentName="SynthGenIIBodyBase">
         <defName>FCP_Gene_Synth_GenII_Tissue_Grey</defName>
-        <label>synth tissue (grey)</label>
-        <labelShortAdj>grey synth</labelShortAdj>
+        <label>synth tissue (gray)</label>
+        <labelShortAdj>gray synth</labelShortAdj>
         <selectionWeight>1</selectionWeight>
         <skinColorOverride>(170, 165, 160)</skinColorOverride>
     </GeneDef>
