@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Institute_Field_Retrieval</defName>
+        <label>field retrieval</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

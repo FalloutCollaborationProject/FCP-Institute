@@ -14,7 +14,7 @@
             <li>(0.35, 0.55, 0.65)</li>
         </colorSpectrum>
         <maxConfigurableAtWorldCreation>2</maxConfigurableAtWorldCreation>
-        <factionNameMaker>NamerFactionOutlander</factionNameMaker>
+        <fixedName>The Institute</fixedName>
         <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
         <pawnSingular>operative</pawnSingular>
         <pawnsPlural>the Institute</pawnsPlural>
