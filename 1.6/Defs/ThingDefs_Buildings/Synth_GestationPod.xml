@@ -38,7 +38,7 @@
         <passability>Impassable</passability>
         <designationCategory>Production</designationCategory>
         <hasInteractionCell>true</hasInteractionCell>
-        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <interactionCellOffset>(0,0,-2)</interactionCellOffset>
         <tickerType>Normal</tickerType>
         <building>
             <isEdifice>true</isEdifice>
