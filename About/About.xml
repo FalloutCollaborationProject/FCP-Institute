@@ -21,11 +21,16 @@
             <packageId>ludeon.rimworld.biotech</packageId>
             <displayName>Biotech</displayName>
         </li>
+        <li>
+            <packageId>ludeon.rimworld.odyssey</packageId>
+            <displayName>Odyssey</displayName>
+        </li>
     </modDependencies>
     <loadAfter>
         <li>Rick.FCP.Core.Tools</li>
         <li>Rick.FCP.EnergyWeapons</li>
         <li>ludeon.rimworld.biotech</li>
+        <li>ludeon.rimworld.odyssey</li>
         <li>Rick.FCP.Minutemen</li>
         <li>Rick.FCP.Furniture</li>
     </loadAfter>
