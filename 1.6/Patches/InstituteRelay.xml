@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- ImmediateAttackFriendly inherits ImmediateAttack's arrival modes. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/RaidStrategyDef[defName="ImmediateAttack" or defName="ImmediateAttackSmart"]/arriveModes</xpath>
+        <value>
+            <li>FCP_ArrivalMode_InstituteRelay</li>
+        </value>
+    </Operation>
+</Patch>

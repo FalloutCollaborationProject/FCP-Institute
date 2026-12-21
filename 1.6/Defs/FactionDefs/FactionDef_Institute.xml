@@ -34,6 +34,19 @@
         <arrivalModeWhitelist>
             <li>FCP_ArrivalMode_InstituteRelay</li>
         </arrivalModeWhitelist>
+        <disallowedRaidStrategies>
+            <li>StageThenAttack</li>
+            <li>Siege</li>
+            <li>ImmediateAttackSappers</li>
+            <li>ImmediateAttackBreaching</li>
+            <li>ImmediateAttackBreachingSmart</li>
+            <li>EmergeFromWater</li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">PsychicRitualSiege</li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">ShamblerAssault</li>
+        </disallowedRaidStrategies>
+        <disallowedRaidAgeRestrictions>
+            <li MayRequire="Ludeon.RimWorld.Biotech">Children</li>
+        </disallowedRaidAgeRestrictions>
         <baseTraderKinds>
             <li>FCP_TraderKind_Institute_Requisition</li>
         </baseTraderKinds>
